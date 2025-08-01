@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+  background-color: #f7f7f7;
+}
+
+header {
+  background-color: #b20000;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 84px;
+  font-weight: larger;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration:double;
+  color: white;
+  font-weight: bold;
+}
+
+.OK {
+  
+
+  background-position: center;
+  color: rgb(0, 0, 0);
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 100px 20px;
+  font-size: larger;
+  
+}
+
+section {
+  padding: 50px 20px;
+  background-color: white;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+h2 {
+  color: #ad3838;
+}
+.h3 {
+  color: black;
+}
+.service-list {
+  list-style: square;
+  padding-left: 20px;
+}
+
+footer {
+  background-color: #b20000;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
